@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DPDESSERT | Where Sweets Defy Physics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">DPDESSERT</div>
+            <ul class="nav-links">
+                <li><a href="index.html#home" class="active">HOME</a></li>
+                <li><a href="index.html#menu">MENU</a></li>
+                <li><a href="profile.html">OWNER</a></li>
+            </ul>
+            <div class="header-icons">
+                <a href="#" id="cart-btn" class="cart-icon"><i class="fa-solid fa-cart-shopping"></i><span
+                        class="bad">0</span></a>
+            </div>
+            <div class="mobile-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items">
+            <!-- Items will be injected here via JS -->
+            <p class="empty-msg">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total">
+                <span>Total:</span>
+                <span class="total-price">$0.00</span>
+            </div>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+    <div class="overlay"></div>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="animate-text">DPDESSERT</h1>
+                <p class="subtitle animate-text delay-1">WHERE SWEETS DEFY PHYSICS</p>
+                <a href="#menu" class="cta-button animate-text delay-2">Explore Menu</a>
+            </div>
+            <div class="hero-image-container animate-img">
+                <img src="assets/hero.png" alt="Levitating Dessert" class="floating-dessert">
+                <div class="floating-particle p1"></div>
+                <div class="floating-particle p2"></div>
+                <div class="floating-particle p3"></div>
+            </div>
+        </section>
+
+        <section id="menu" class="products">
+            <h2 class="section-title">Our Creations</h2>
+            <div class="product-grid">
+                <!-- Card 1 -->
+                <div class="product-card" data-name="Semcrashite" data-price="25.00">
+                    <div class="card-image">
+                        <img src="assets/chocolate_slice.png" alt="Semcrashite Cake">
+                    </div>
+                    <div class="card-info">
+                        <h3>Semcrashite</h3>
+                        <p class="desc">Dense sponge, Ganache layers</p>
+                        <div class="price-row">
+                            <div class="price">
+                                <span class="currency">$</span>25.00
+                            </div>
+                            <button class="order-btn">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="product-card" data-name="Semp or Gold" data-price="28.00">
+                    <div class="card-image">
+                        <img src="assets/cheesecake.png" alt="Semp Or Gold Cheesecake">
+                    </div>
+                    <div class="card-info">
+                        <h3>Semp or Gold</h3>
+                        <p class="desc">New York Style, Berry Compote</p>
+                        <div class="price-row">
+                            <div class="price">
+                                <span class="currency">$</span>28.00
+                            </div>
+                            <button class="order-btn">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="product-card" data-name="Nem Wanies" data-price="30.00">
+                    <div class="card-image">
+                        <img src="assets/macarons.png" alt="Nem Wanies Macarons">
+                    </div>
+                    <div class="card-info">
+                        <h3>Nem Wanies</h3>
+                        <p class="desc">Assorted Premium Macarons</p>
+                        <div class="price-row">
+                            <div class="price">
+                                <span class="currency">$</span>30.00
+                            </div>
+                            <button class="order-btn">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="product-card" data-name="Seatcm Sohatits" data-price="20.00">
+                    <div class="card-image">
+                        <img src="assets/chocolate_slice.png" alt="Seatcm Sohatits">
+                    </div>
+                    <div class="card-info">
+                        <h3>Seatcm Sohatits</h3>
+                        <p class="desc">Velvet texture, Dark Essence</p>
+                        <div class="price-row">
+                            <div class="price">
+                                <span class="currency">$</span>20.00
+                            </div>
+                            <button class="order-btn">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="product-card" data-name="Ficmpree Golk" data-price="22.00">
+                    <div class="card-image">
+                        <img src="assets/cheesecake.png" alt="Ficmpree Golk">
+                    </div>
+                    <div class="card-info">
+                        <h3>Ficmpree Golk</h3>
+                        <p class="desc">Creamy delight, Golden crust</p>
+                        <div class="price-row">
+                            <div class="price">
+                                <span class="currency">$</span>22.00
+                            </div>
+                            <button class="order-btn">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="product-card" data-name="Renrrmrx Mgant" data-price="24.00">
+                    <div class="card-image">
+                        <img src="assets/macarons.png" alt="Renrrmrx Mgant">
+                    </div>
+                    <div class="card-info">
+                        <h3>Renrrmrx Mgant</h3>
+                        <p class="desc">Vanilla Sky, Rose Petal</p>
+                        <div class="price-row">
+                            <div class="price">
+                                <span class="currency">$</span>24.00
+                            </div>
+                            <button class="order-btn">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 7 (New) -->
+                <div class="product-card" data-name="Velvet Tiramisu" data-price="26.00">
+                    <div class="card-image">
+                        <img src="assets/tiramisu.png" alt="Velvet Tiramisu">
+                    </div>
+                    <div class="card-info">
+                        <h3>Velvet Tiramisu</h3>
+                        <p class="desc">Italian classic, Coffee bloom</p>
+                        <div class="price-row">
+                            <div class="price">
+                                <span class="currency">$</span>26.00
+                            </div>
+                            <button class="order-btn">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 8 (New) -->
+                <div class="product-card" data-name="Midnight Tart" data-price="29.00">
+                    <div class="card-image">
+                        <img src="assets/fruit_tart.png" alt="Midnight Fruit Tart">
+                    </div>
+                    <div class="card-info">
+                        <h3>Midnight Tart</h3>
+                        <p class="desc">Forest berries, Vanilla custard</p>
+                        <div class="price-row">
+                            <div class="price">
+                                <span class="currency">$</span>29.00
+                            </div>
+                            <button class="order-btn">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 9 (New) -->
+                <div class="product-card" data-name="Crystal Ice Cream" data-price="18.00">
+                    <div class="card-image">
+                        <img src="assets/ice_cream.png" alt="Crystal Ice Cream">
+                    </div>
+                    <div class="card-info">
+                        <h3>Crystal Ice Cream</h3>
+                        <p class="desc">Choco-Vanilla, Caramel Drizzle</p>
+                        <div class="price-row">
+                            <div class="price">
+                                <span class="currency">$</span>18.00
+                            </div>
+                            <button class="order-btn">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 10 (New) -->
+                <div class="product-card" data-name="Gravity Shake" data-price="21.00">
+                    <div class="card-image">
+                        <img src="assets/shake.png" alt="Gravity Defying Shake">
+                    </div>
+                    <div class="card-info">
+                        <h3>Gravity Shake</h3>
+                        <p class="desc">Loaded Chocolate, Whipped Peak</p>
+                        <div class="price-row">
+                            <div class="price">
+                                <span class="currency">$</span>21.00
+                            </div>
+                            <button class="order-btn">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 11 (New) -->
+                <div class="product-card" data-name="Golden Truffles" data-price="32.00">
+                    <div class="card-image">
+                        <img src="assets/truffles.png" alt="Golden Truffles">
+                    </div>
+                    <div class="card-info">
+                        <h3>Golden Truffles</h3>
+                        <p class="desc">Gold-dusted, Dark Ganache</p>
+                        <div class="price-row">
+                            <div class="price">
+                                <span class="currency">$</span>32.00
+                            </div>
+                            <button class="order-btn">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 12 (New) -->
+                <div class="product-card" data-name="Molten Core" data-price="27.00">
+                    <div class="card-image">
+                        <img src="assets/lava_cake.png" alt="Molten Lava Cake">
+                    </div>
+                    <div class="card-info">
+                        <h3>Molten Core</h3>
+                        <p class="desc">Warm center, Vanilla scoop</p>
+                        <div class="price-row">
+                            <div class="price">
+                                <span class="currency">$</span>27.00
+                            </div>
+                            <button class="order-btn">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Story Section -->
+        <section id="about" class="story-section">
+            <div class="story-bg"></div>
+            <div class="story-container">
+                <div class="story-content">
+                    <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Our Story</h2>
+                    <p class="story-text">
+                        "I wanted to create sweets that defy expectation. DPDESSERT is the culmination of years of
+                        experimenting with physics and pastry. We don't just bake; we engineer edible experiences that
+                        challenge gravity and delight the senses."
+                    </p>
+                    <p class="story-text">
+                        From our humble beginnings in a small kitchen to our flagship store, every creation is a
+                        testament to our passion for the impossible.
+                    </p>
+                </div>
+                <div class="story-images">
+                    <div class="circle-img img-1">
+                        <img src="assets/chef.png" alt="Chef Elena">
+                    </div>
+                    <div class="circle-img img-2">
+                        <img src="assets/truffles.png" alt="Signature Dark Chocolate">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Recipes Section -->
+        <section id="featured" class="featured-section">
+            <h2 class="section-title">Featured Recipes</h2>
+            <div class="featured-container">
+                <div class="featured-card">
+                    <img src="assets/bark.png" alt="Bark Chocolates">
+                    <div class="featured-info">
+                        <h3>BARK CHOCOLATES</h3>
+                        <p>Forest Berry & Espresso</p>
+                        <div class="price-row" style="border: none; padding: 0;">
+                            <div class="price"><span class="currency">$</span>18.00</div>
+                            <span class="stock-status">Limited Edition</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonials">
+                    <div class="testimonial-card">
+                        <p>"The anti-gravity cake was the highlight of our wedding. Absolutely mind-bending and
+                            delicious!"</p>
+                        <div class="user-profile">
+                            <img src="assets/avatar1.png" alt="User">
+                            <span>Sarah Jenkins</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"I've never tasted chocolate like this before. The texture is simply out of this world."</p>
+                        <div class="user-profile">
+                            <img src="assets/avatar2.png" alt="User">
+                            <span>Michael Chen</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="profile.html">Owner</a>
+            </div>
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-col newsletter">
+                <h4>Newsletter</h4>
+                <form>
+                    <input type="email" placeholder="Your Email">
+                    <button>SUBSCRIBE</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 DPDESSERT. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="theme-toggle">
+        <i class="fa-solid fa-moon"></i> <span>VANILLA LIGHT MODE</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
