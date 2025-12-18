@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Owner Profile | DPDESSERT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Inline Profile Specific Styles */
+        .profile-section {
+            padding: 8rem 5% 5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .profile-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 20px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.8s forwards;
+        }
+
+        @media(min-width: 900px) {
+            .profile-card {
+                flex-direction: row;
+                height: 600px;
+            }
+        }
+
+        .profile-image {
+            flex: 1;
+            background: url('assets/chef.png') no-repeat center center/cover;
+            min-height: 400px;
+            position: relative;
+        }
+
+        .profile-image::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to right, rgba(18, 18, 18, 0) 50%, rgba(18, 18, 18, 1) 100%);
+        }
+
+        @media(max-width: 900px) {
+            .profile-image::after {
+                background: linear-gradient(to bottom, rgba(18, 18, 18, 0) 50%, rgba(18, 18, 18, 1) 100%);
+            }
+        }
+
+        .profile-content {
+            flex: 1.2;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .profile-role {
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .profile-name {
+            font-family: var(--font-head);
+            font-size: 3rem;
+            color: var(--text-main);
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+        }
+
+        .profile-bio {
+            color: var(--text-muted);
+            line-height: 1.8;
+            margin-bottom: 2rem;
+            font-size: 1rem;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            color: var(--text-main);
+        }
+
+        .contact-item i {
+            color: var(--gold);
+            font-size: 1.2rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .social-link {
+            width: 45px;
+            height: 45px;
+            border: 1px solid var(--card-border);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .social-link:hover {
+            color: var(--gold);
+            border-color: var(--gold);
+            transform: translateY(-5px);
+        }
+
+        .contact-form {
+            margin-top: 2rem;
+            border-top: 1px solid var(--card-border);
+            padding-top: 2rem;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--card-border);
+            padding: 1rem;
+            border-radius: 8px;
+            color: white;
+            font-family: var(--font-body);
+        }
+
+        input:focus,
+        textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+
+        textarea {
+            resize: none;
+            height: 100px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">DPDESSERT</div>
+            <ul class="nav-links">
+                <li><a href="index.html#home">HOME</a></li>
+                <li><a href="index.html#menu">MENU</a></li>
+                <li><a href="profile.html" class="active">OWNER</a></li>
+            </ul>
+            <!-- Cart Icon (Hidden on this page or functional? Let's keep it consistent) -->
+            <div class="header-icons">
+                <!-- Basic link back to menu for cart -->
+                <a href="index.html#menu" class="cart-icon"><i class="fa-solid fa-arrow-left"></i> BACK TO MENU</a>
+            </div>
+            <div class="mobile-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main class="profile-section">
+        <div class="profile-card">
+            <div class="profile-image"></div>
+            <div class="profile-content">
+                <span class="profile-role">Owner & Head Patissier</span>
+                <h1 class="profile-name">Chef Elena D.</h1>
+                <p class="profile-bio">
+                    With over 15 years of experience in high-concept confectionery, Elena "DP" created DPDESSERT to
+                    challenge the boundaries of texture and gravity. Her philosophy is simple: dessert should not just
+                    be eaten; it should be experienced.
+                </p>
+
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>owner@dpdessert.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+1 (555) 019-2834</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>New York, NY</span>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+
+                <form class="contact-form">
+                    <h3 style="margin-bottom: 1rem; color: var(--gold);">Send a Message</h3>
+                    <div class="form-row">
+                        <input type="text" placeholder="Your Name">
+                        <input type="email" placeholder="Your Email">
+                    </div>
+                    <textarea placeholder="Message..."></textarea>
+                    <button type="button" class="order-btn" style="width: 100%; margin-top: 1rem;">SEND MESSAGE</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
